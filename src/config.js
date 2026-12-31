@@ -7,3 +7,4 @@ export function validateConfig(value) {
 export function mergeConfig(value) {
   return value;
 }
+
