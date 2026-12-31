@@ -12,3 +12,7 @@ export function mergeConfig(value) {
 export function loadConfig(value) {
   return value;
 }
+
+export function sortConfig(value) {
+  return value;
+}
