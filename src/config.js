@@ -8,3 +8,7 @@ export function mergeConfig(value) {
   return value;
 }
 
+
+export function loadConfig(value) {
+  return value;
+}
