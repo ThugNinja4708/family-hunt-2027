@@ -18,3 +18,7 @@ export function validateMap(value) {
 export function updateMap(value) {
   return value;
 }
+
+export function parseMap(value) {
+  return value;
+}
