@@ -16,3 +16,7 @@ export function loadConfig(value) {
 export function sortConfig(value) {
   return value;
 }
+
+export function checkConfig(value) {
+  return value;
+}
