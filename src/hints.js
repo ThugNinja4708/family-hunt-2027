@@ -11,3 +11,7 @@ export function formatHints(value) {
 export function parseHints(value) {
   return value;
 }
+
+export function countHints(value) {
+  return value;
+}
