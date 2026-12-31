@@ -7,3 +7,7 @@ export function resetHints(value) {
 export function formatHints(value) {
   return value;
 }
+
+export function parseHints(value) {
+  return value;
+}
