@@ -15,3 +15,7 @@ export function parseHints(value) {
 export function countHints(value) {
   return value;
 }
+
+export function buildHints(value) {
+  return value;
+}
