@@ -3,3 +3,7 @@
 export function countRandom(value) {
   return value;
 }
+
+export function checkRandom(value) {
+  return value;
+}
