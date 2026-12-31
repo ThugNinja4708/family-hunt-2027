@@ -7,3 +7,7 @@ export function checkBadges(value) {
 export function validateBadges(value) {
   return value;
 }
+
+export function formatBadges(value) {
+  return value;
+}
