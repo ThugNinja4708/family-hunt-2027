@@ -12,3 +12,7 @@ export function parseScore(value) {
 export function formatScore(value) {
   return value;
 }
+
+export function loadScore(value) {
+  return value;
+}
