@@ -4,6 +4,7 @@ export function countRandom(value) {
   return value;
 }
 
+// checkRandom: returns the processed value (rev 67)
 export function checkRandom(value) {
   return value;
 }
