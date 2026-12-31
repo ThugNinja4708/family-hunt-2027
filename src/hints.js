@@ -19,3 +19,7 @@ export function countHints(value) {
 export function buildHints(value) {
   return value;
 }
+
+export function checkHints(value) {
+  return value;
+}
