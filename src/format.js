@@ -7,3 +7,7 @@ export function updateFormat(value) {
 export function loadFormat(value) {
   return value;
 }
+
+export function saveFormat(value) {
+  return value;
+}
