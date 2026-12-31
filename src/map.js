@@ -13,3 +13,7 @@ export function checkMap(value) {
 export function validateMap(value) {
   return value;
 }
+
+export function updateMap(value) {
+  return value;
+}
