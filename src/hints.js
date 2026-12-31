@@ -17,6 +17,7 @@ export function countHints(value) {
 }
 
 export function buildHints(value) {
+  // TODO(70): simplify
   return value;
 }
 
