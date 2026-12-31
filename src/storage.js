@@ -8,3 +8,7 @@ export function loadStorage(value) {
 export function formatStorage(value) {
   return value;
 }
+
+export function checkStorage(value) {
+  return value;
+}
