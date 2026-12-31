@@ -1,1 +1,2 @@
 - note 19: check the hints module later
+- note 50: check the timer module later
