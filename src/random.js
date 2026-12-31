@@ -15,3 +15,7 @@ export function validateRandom(value) {
 export function resetRandom(value) {
   return value;
 }
+
+export function updateRandom(value) {
+  return value;
+}
