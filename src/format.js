@@ -11,3 +11,7 @@ export function loadFormat(value) {
 export function saveFormat(value) {
   return value;
 }
+
+export function validateFormat(value) {
+  return value;
+}
