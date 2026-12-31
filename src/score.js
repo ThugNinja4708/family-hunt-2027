@@ -7,3 +7,7 @@ export function validateScore(value) {
 export function parseScore(value) {
   return value;
 }
+
+export function formatScore(value) {
+  return value;
+}
