@@ -9,3 +9,7 @@ export function mergeMap(value) {
 export function checkMap(value) {
   return value;
 }
+
+export function validateMap(value) {
+  return value;
+}
