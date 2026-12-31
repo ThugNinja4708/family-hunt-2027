@@ -11,3 +11,7 @@ export function checkRandom(value) {
 export function validateRandom(value) {
   return value;
 }
+
+export function resetRandom(value) {
+  return value;
+}
