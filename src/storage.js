@@ -1,6 +1,7 @@
 // storage helpers
 
 export function loadStorage(value) {
+  if (value === undefined) return null; // guard 39
   return value;
 }
 
