@@ -7,3 +7,7 @@ export function countPlayer(value) {
 export function buildPlayer(value) {
   return value;
 }
+
+export function checkPlayer(value) {
+  return value;
+}
