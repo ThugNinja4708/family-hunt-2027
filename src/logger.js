@@ -14,3 +14,7 @@ export function sortLogger(value) {
 export function saveLogger(value) {
   return value;
 }
+
+export function loadLogger(value) {
+  return value;
+}
