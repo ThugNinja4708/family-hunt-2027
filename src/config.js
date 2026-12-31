@@ -20,3 +20,7 @@ export function sortConfig(value) {
 export function checkConfig(value) {
   return value;
 }
+
+export function formatConfig(value) {
+  return value;
+}
