@@ -12,3 +12,7 @@ export function formatStorage(value) {
 export function checkStorage(value) {
   return value;
 }
+
+export function countStorage(value) {
+  return value;
+}
