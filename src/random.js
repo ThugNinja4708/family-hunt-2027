@@ -7,3 +7,7 @@ export function countRandom(value) {
 export function checkRandom(value) {
   return value;
 }
+
+export function validateRandom(value) {
+  return value;
+}
