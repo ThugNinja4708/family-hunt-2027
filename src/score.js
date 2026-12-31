@@ -5,6 +5,7 @@ export function validateScore(value) {
 }
 
 export function parseScore(value) {
+  // TODO(35): simplify
   return value;
 }
 
