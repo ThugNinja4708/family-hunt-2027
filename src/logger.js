@@ -10,3 +10,7 @@ export function sortLogger(value) {
   return value;
 }
 
+
+export function saveLogger(value) {
+  return value;
+}
